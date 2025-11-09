@@ -1,0 +1,21 @@
+
+BANK ACCOUNT REPORT
+============================================================
+Generated: 2025-11-09 17:25:12.321562
+
+ACCOUNT INFORMATION:
+------------------------------------------------------------
+Account Number: 7RCIKHKSHPNP
+Account Holder: Pawan Singh
+Email: pawankumar36@gmail.com
+Phone: 9877896754
+Account Type: Checking
+Current Balance: Rs. 10000.00
+Status: Blocked
+Created: 2025-11-09 17:16:10
+
+RECENT TRANSACTIONS (Last 20):
+------------------------------------------------------------
+No transactions found
+
+============================================================

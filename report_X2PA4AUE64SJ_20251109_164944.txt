@@ -1,0 +1,23 @@
+
+BANK ACCOUNT REPORT
+============================================================
+Generated: 2025-11-09 16:49:44.324799
+
+ACCOUNT INFORMATION:
+------------------------------------------------------------
+Account Number: X2PA4AUE64SJ
+Account Holder: Suryansh
+Email: suryansh@gmail.com
+Phone: 8859125511
+Account Type: Savings
+Current Balance: Rs. 21000.00
+Status: Active
+Created: 2025-11-09 16:45:53
+
+RECENT TRANSACTIONS (Last 20):
+------------------------------------------------------------
+Transfer     Rs. 2000.00    2025-11-09 16:48:13 - Transfer to 7QKSW97CXDL7
+Deposit      Rs. 5000.00    2025-11-09 16:47:05 - Deposit
+Withdrawal   Rs. 2000.00    2025-11-09 16:46:46 - Withdrawal
+
+============================================================

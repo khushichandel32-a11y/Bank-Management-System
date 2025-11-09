@@ -1,0 +1,32 @@
+
+BANK ACCOUNT REPORT
+============================================================
+Generated: 2025-11-09 17:22:58.878716
+
+ACCOUNT INFORMATION:
+------------------------------------------------------------
+Account Number: B6CK0ZH2PXSD
+Account Holder: ella
+Email: ella235@gmail.com
+Phone: 9927853491
+Account Type: Savings
+Current Balance: Rs. 114250.00
+Status: Active
+Created: 2025-11-09 16:53:36
+
+RECENT TRANSACTIONS (Last 20):
+------------------------------------------------------------
+Deposit      Rs. 100000.00  2025-11-09 17:03:44 - Deposit
+Transfer     Rs. 1500.00    2025-11-09 16:56:27 - Transfer to 8IJDZV9S9YNS
+Withdrawal   Rs. 250.00     2025-11-09 16:55:21 - shop
+Deposit      Rs. 15000.00   2025-11-09 16:54:50 - rent
+
+============================================================
+
+LOAN INFORMATION:
+------------------------------------------------------------
+Loan Amount: Rs. 1200000.00
+Interest Rate: 8.00%
+Monthly Payment: Rs. 47123.80
+Amount Paid: Rs. 0.00
+Status: Active
